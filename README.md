@@ -1,48 +1,45 @@
-# ON — FEEL THE DIFFERENCE
+# On — Find Your Way
 
-On SS26 러닝 캠페인 **FEEL THE DIFFERENCE** 쇼잉 페이지입니다.
-Experience Design B 2026 · LEENAKYUNG
+피그마 디자인을 바탕으로 제작한 이나경의 경험디자인 포트폴리오입니다.
+HTML, CSS, JavaScript로 구성되어 별도의 설치나 빌드 없이 실행됩니다.
 
-## 구성
+## GitHub에 업로드하기
 
-| 섹션 | 내용 |
-|---|---|
-| Cover | 캠페인 표지 |
-| 01 Overview | 브랜드 소개 · 캠페인 사진 콜라주 |
-| 02 Background | 브랜드 선정 이유 (Experience / Visual Expansion / Connection) |
-| 03 Campaign | 캠페인 소개 · 빌딩 랩 목업 |
-| 04 Logo | 커스텀 레터링 · 비율 가이드 · 벡터 구조 모션 |
-| 05 Design System | 타이포그래피(굵기 전환 모션) · 컬러 |
+1. 새 GitHub 저장소를 만듭니다.
+2. 이 폴더 안의 `index.html`, `style.css`, `script.js`, `assets` 폴더, `.nojekyll`을 저장소 최상위에 업로드합니다. ZIP 파일은 먼저 압축을 풀어 주세요.
+3. 저장소의 **Settings → Pages → Build and deployment**에서 **Deploy from a branch**를 선택합니다.
+4. **main**, **/ (root)**를 선택하고 **Save**를 누릅니다.
+5. 배포가 끝나면 Pages에 표시된 주소로 접속합니다.
 
-## 실행
+`index.html`만 올리면 이미지와 스타일이 표시되지 않습니다. `assets` 폴더도 함께 올려 주세요. 프로젝트 저장소 하위 주소에서도 동작하도록 모든 이미지 경로는 상대 경로로 구성했습니다.
 
-빌드 과정 없는 정적 페이지입니다. `index.html`을 브라우저로 열면 됩니다.
+## 구현 범위
 
-1920px 디자인을 기준으로, 화면 폭에 맞춰 전체 비율이 함께 줄거나 늘어납니다.
+- 원본 1920px 아트보드의 배치와 비율을 화면 너비에 맞게 축소합니다.
+- 피그마에서 제공된 이미지와 SVG는 로컬 파일로 포함했습니다.
+- 로고 이동과 등장 모션, SNS 이미지의 3초 자동 전환과 0.5초 디졸브, 맨 위로 이동, 이메일 링크를 포함합니다. 외부 SVG 내부의 획 드로잉은 정적 SVG로 표시됩니다.
+- 로컬에 있던 `poster-grid-system-motion.mp4`를 포스터 모션 위치에 연결했습니다.
+- 글꼴은 Google Fonts와 Pretendard CDN에서 불러오므로 인터넷 연결이 필요합니다.
+- 제공받은 원본 릴스 3개를 웹페이지 안에서 재생합니다. 기본은 음소거 자동 재생과 반복 재생이며, 재생 컨트롤로 일시정지하거나 소리를 켤 수 있습니다. 자동 재생을 차단하는 브라우저에서는 재생 버튼을 누르세요. 기기의 동작 줄이기 설정을 켜면 자동 재생하지 않습니다.
+- 영상은 재인코딩 없이 MP4의 재생 정보를 파일 앞부분으로 이동해 웹 스트리밍에 맞게 저장했습니다. 원본 화질과 오디오를 유지합니다.
 
-## GitHub Pages 배포
+## 릴스 영상 순서
 
-1. 이 폴더를 저장소에 올립니다.
-2. **Settings → Pages → Branch: `main` / `(root)`** 를 선택합니다.
-3. `https://<아이디>.github.io/<저장소명>/` 에서 확인합니다.
+| 위치 | 파일 | 내용 |
+| --- | --- | --- |
+| 왼쪽 | `assets/reel-1.mp4` | 횡단보도를 달리는 러너들 |
+| 가운데 | `assets/reel-2.mp4` | 푸른 하늘과 러닝화 밑창 |
+| 오른쪽 | `assets/reel-3.mp4` | 러닝화 끈을 묶는 장면 |
 
 ## 파일
 
 ```
 index.html
 style.css
-script.js        # 로고 모션 패널 앵커 포인트
+script.js
 assets/
-  on-logo.svg
-  lettering.svg
-  lettering-zoom.svg
-  hero.jpg  campaign-billboard.jpg
-  background-01.jpg  background-02.jpg
-  logo-construction.png
-  card-1.jpg … card-6.jpg
+.nojekyll
+README.md
 ```
 
-## 사용 서체
-
-- Instrument Sans (Google Fonts)
-- Pretendard (jsDelivr CDN)
+기존 작업 폴더의 `index.html`은 보존했으며, 이 폴더가 새 업로드 결과물입니다.
