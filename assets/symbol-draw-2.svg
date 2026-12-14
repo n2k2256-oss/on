@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="204.672" height="166.969" viewBox="0 0 204.672 166.969" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="02 &#194;&#183; &#234;&#179;&#161;&#236;&#132;&#160;&#236;&#157;&#132; &#235;&#148;&#176;&#235;&#157;&#188; &#236;&#141;&#168;&#236;&#167;&#128;&#235;&#138;&#148; &#237;&#154;&#141;">
+<mask id="mask0_0_30" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="-13" width="205" height="180">
+<g id="02 &#194;&#183; &#237;&#149;&#132;&#234;&#184;&#176; &#234;&#178;&#189;&#235;&#161;&#156; &#235;&#167;&#136;&#236;&#138;&#164;&#237;&#129;&#172;">
+<path id="Vector" pathLength="1" d="M185.436 -12.022V5.15229C185.436 40.789 176.208 77.7137 161.198 104.454C146.205 131.194 125.355 147.733 102.337 147.733C79.3453 147.733 58.4785 131.194 43.4682 104.454C28.475 77.7137 19.2352 40.789 19.2352 5.15229V-12.022" stroke-width="34" stroke-linejoin="round" stroke="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_0_30)">
+<path id="02 &#194;&#183; &#236;&#149;&#158; &#237;&#131;&#128;&#236;&#155;&#144; &#237;&#149;&#152;&#235;&#139;&#168; &#194;&#183; &#235;&#129;&#157; &#236;&#130;&#172;&#236;&#132;&#160; &#235;&#148;&#148;&#237;&#133;&#140;&#236;&#157;&#188;" d="M38.4721 0C38.4721 38.1266 47.1466 71.6883 60.2495 95.0382C73.6747 118.963 89.2738 128.497 102.336 128.497C115.398 128.497 130.997 118.963 144.422 95.0382C157.525 71.6883 166.2 38.1266 166.2 10.7722L176.972 0H204.672C204.672 43.4342 194.88 83.7392 177.974 113.866C161.391 143.417 135.44 166.969 102.336 166.969C69.2314 166.969 43.2806 143.417 26.6976 113.866C9.79219 83.7392 0 43.4342 0 10.7722L10.7722 0H38.4721Z" fill="white"/>
+</g>
+</g>
+<style><![CDATA[mask path{/* Requires pathLength="1" on the SVG path element. */ stroke-dashoffset: 0; animation: kf_2804_11055_path-trim_0 4.51554s linear; animation-iteration-count: infinite; animation-play-state:running;}@keyframes kf_2804_11055_path-trim_0 { 0% { stroke-dasharray: 0 1; visibility: hidden; } 12.955% { animation-timing-function: linear; stroke-dasharray: 0 1; visibility: hidden; } 28.311% { stroke-dasharray: 1 1; visibility: visible; } 100% { stroke-dasharray: 1 1; visibility: visible; } }@media(prefers-reduced-motion:reduce){mask path{animation:none!important;visibility:visible;stroke-dasharray:none;}}]]></style></svg>
