@@ -39,9 +39,17 @@
     }
   }
   document.querySelectorAll('video').forEach(video => {
+    const designSystem = video.dataset.nodeId === '2812:11701';
     video.muted = true;
-    video.controls = true;
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    video.controls = !designSystem;
+    if (designSystem) {
+      video.autoplay = true;
+      video.loop = true;
+      video.playsInline = true;
+      video.removeAttribute('controls');
+      video.disablePictureInPicture = true;
+    }
+    if (!designSystem && matchMedia('(prefers-reduced-motion: reduce)').matches) {
       video.autoplay = false;
       video.pause();
     } else video.play().catch(() => {});
@@ -54,5 +62,13 @@
       if (video.paused) video.play().catch(() => {});
       else video.pause();
     });
+  });
+  // Resolve section links after the scaled artboard has its final dimensions.
+  window.addEventListener('pageshow', () => {
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      const section = id && document.getElementById(id);
+      if (section) window.scrollTo({top: section.getBoundingClientRect().top + scrollY - 32, behavior: 'instant'});
+    }));
   });
 })();
